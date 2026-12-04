@@ -3,7 +3,7 @@ a = input ("Введите месяц от 1 до 12:")
 while type(a) != int:
     try:
         a = int(a)
-    except valveError:
+    except valueError:
         print ("")
         a = input("введите заново")
 b=(a/2)*10%10
